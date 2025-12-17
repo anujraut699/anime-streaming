@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Audiowide|Sofia|Trirong">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+ <!-- Boxicons CDN Link -->
+    <link href='https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css' rel='stylesheet'>
+<link rel="stylesheet" href="./CSS/style.css">
+<link rel="stylesheet" href="./CSS/homepage.css">
+<link rel="stylesheet" href="./CSS/genre.css">
+
+</head>
+<title>Anime Tales(Genre)</title>
+<body>
+  
+  <div class="topnav">
+    <a href="./homepage.html"><img src="./img/Anime tales.png" width="200px"></a>
+    <a href="./search.html"><i class="fa fa-search"></i></a>
+  </div>
+  
+  <div class="navbar">
+    <a  href="./genre.html"><i class='bx bx-happy-alt' ></i></a>
+    <a href="./star.html"><i class='bx bx-star' ></i></a>
+    <a href="./homepage.html"> <i class='bx bx-home'></i></a>
+    <a href="./a-z.html"><i class='bx bx-sort-a-z' ></i></a>
+    <a href="./contact.html"> <i class='bx bxs-user' ></i></a>
+  </div>
+  <div class="sidebar">
+    <div class="logo-details">
+        <div class="logo_name"><a href="./homepage.html"><img src="img/Anime tales.png"  style="width: 80%;"></a></div>
+        <i class='bx bx-menu' id="btn" ></i>
+    </div>
+    <ul class="nav-list">
+      <li>
+        <a href="./search.html">
+          <i class='bx bx-search'></i>
+          <span class="links_name">Search</span>
+        </a>
+         <span class="tooltip">Search</span>
+      </li>
+      <li>
+        <a href="./homepage.html">
+          <i class='bx bx-home'></i>
+          <span class="links_name">Home</span>
+        </a>
+         <span class="tooltip">Home</span>
+      </li>
+      <li>
+       <a href="./contact.html">
+         <i class='bx bxs-user' ></i>
+         <span class="links_name">Contact</span>
+       </a>
+       <span class="tooltip">Contact</span>
+     </li>
+     <li>
+       <a href="./a-z.html">
+         <i class='bx bx-sort-a-z' ></i>
+         <span class="links_name">A to Z</span>
+       </a>
+       <span class="tooltip">A to Z</span>
+     </li>
+     <li>
+       <a href="./genre.html">
+         <i class='bx bx-happy-alt' ></i>
+         <span class="links_name">Genre</span>
+       </a>
+       <span class="tooltip">Genre</span>
+     </li>
+
+     <li>
+      <a href="./star.html">
+        <i class='bx bx-star' ></i>
+        <span class="links_name">Rating</span>
+      </a>
+      <span class="tooltip">Rating</span>
+    </li>
+     
+    </ul>
+  </div>
+
+  <div class="a6">
+<div id="myNav" class="overlay">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <div class="overlay-content">
+  <div class="container">
+  <h1>Genre</h1>
+  <div class="row">
+    
+    <form class="a6">
+      <div class="col-sm-2">
+        <label>
+          <input type="checkbox" value="action" id="action" />Action
+</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Advanture" id="Advanture" />Advanture</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Comedy" id="Comedy" />Comedy</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Drama" id="Drama" />Drama</label>
+        <br>
+      </div>
+      <div class="col-sm-2">
+        <label>
+          <input type="checkbox" value="Slice of Life" id="Slice of Life" />Slice Of Life</label>
+
+        <br>
+        <label>
+          <input type="checkbox" value="Fantasy" id="Fantasy" />Fantasy</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Magic" id="Magic" />Magic</label>
+        <br>
+        <label>
+          <input type="checkbox" value="supernatural" id="supernatural" />supernatural</label>
+        <br>
+      </div>
+      <div class="col-sm-2">
+        <label>
+          <input type="checkbox" value="Horror" id="horror" />Horror</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Mystery" id="Mystery" />Mystery</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Psychological" id="Psychological" />Psychological</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Romance" id="Romance" />Romance</label>
+        <br>
+      </div>
+      <div class="col-sm-2">
+        <label>
+          <input type="checkbox" value="Military" id="Military" />Military</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Mecha" id="Mecha" />Mecha</label> 
+        <br>
+        <label>
+          <input type="checkbox" value="History" id="History" />History</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Kids" id="Kids" />Kids</label>
+        <br>
+      </div>
+      <div class="col-sm-2">
+        <label>
+          <input type="checkbox" value="Seinen" id="Seinen" />Seinen</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Shonen" id="Shonen" />Shonen</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Isekai" id="Isekai" />Isekai</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Echii" id="Echii" />Echii</label>
+        <br>
+      </div>
+      <div class="col-sm-2">
+        <label>
+          <input type="checkbox" value="Sci-Fi" id="Sci-Fi" />Sci-Fi</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Game" id="Game" />Game</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Martial Arts" id="Martial Arts" />Martial Arts</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Post-Apocalyptic" id="Post-Apocalyptic" />Post-Apocalyptic</label>
+        <br>
+      </div>
+      <div class="col-sm-2">
+        <label>
+          <input type="checkbox" value="Sports" id="Sports" />Sports</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Police" id="Police" />Police</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Super Power" id="Super Power" />Super Power</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Harem" id="Harem" />Harem</label>
+        <br>
+      </div>
+  
+      <div class="col-sm-2">
+        <label>
+          <input type="checkbox" value="Demons" id="Demons" />Demons</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Josei" id="Josei" />Josei</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Parody" id="Parody" />Parody</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Music" id="Music" />Music</label>
+        <br>
+      </div>
+      <div class="col-sm-2">
+        <label>
+          <input type="checkbox" value="School" id="School" />School</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Vampire" id="Vampire" />Vampire</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Tragedy" id="Tragedy" />Tragedy</label>
+        <br>
+        <label>
+          <input type="checkbox" value="Yuri" id="Yuri" />Yuri</label>
+        <br>
+      </div>
+      
+    </form>
+  </div>
+</div>
+</div>
+  </div>
+</div>
+
+<div class="a6">
+<div class="span1"><span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; Select Genre</span></div>
+ <div class="animals">
+    <div class="animal" data-category="Advanture">
+      <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+  </div>
+  <div class="animal" data-category="Advanture">
+    <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+</div>
+<div class="animal" data-category="action">
+  <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+</div>
+<div class="animal" data-category="Comedy">
+  <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+</div>
+<div class="animal" data-category="Echii">
+  <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+</div>
+<div class="animal" data-category="Advanture">
+  <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+</div>
+<div class="animal" data-category="Advanture">
+  <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+</div>
+<div class="animal" data-category="Advanture">
+  <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+</div>
+<div class="animal" data-category="Advanture">
+  <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+</div>
+<div class="animal" data-category="Advanture">
+  <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+</div>
+<div class="animal" data-category="Advanture">
+  <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+</div>
+<div class="animal" data-category="Advanture">
+  <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+</div>
+<div class="animal" data-category="Advanture">
+  <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+</div>
+<div class="animal" data-category="Advanture">
+  <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+</div>
+<div class="animal" data-category="Advanture">
+  <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+</div>
+<div class="animal" data-category="Advanture">
+  <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+</div>
+<div class="animal" data-category="Police">
+  <img src="./Parasyte/parasyte.jpg" width="100%">
+<div class="desc">The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants</div>
+</div>
+
+    
+  </div>
+</div>
+
+
+<script src="./JS/genre.js"></script>
+  <script src="./JS/sidebar.js"></script>
+  </body>
+  </html>

@@ -1,0 +1,373 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #28282b;
+  }
+
+
+
+ ::-webkit-scrollbar{
+  width: 10px;
+}
+/* Track */
+::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #888; 
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555; 
+}
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 500px) {
+  ::-webkit-scrollbar{
+    display: none;
+  }
+}
+  .topnav {
+    overflow: hidden;
+    background-color: black;
+
+  }
+  
+  .topnav a {
+    float: left;
+    display: block;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    margin-left: 25px;
+    margin-bottom: 10px;
+    margin-right: 20px;
+    text-decoration: none;
+    font-size: 25px;
+  }
+  
+  .topnav a:hover {
+   opacity: 0.5;
+  }
+  
+  .topnav a.active {
+    color: white;
+  }
+  
+  .topnav .icon {
+    display: none;
+  }
+  
+  @media screen and (max-width: 1000px) {
+          .topnav a:nth-of-type(3){display: none;}
+          .topnav a:nth-of-type(2){display: none;}
+          .topnav a:nth-of-type(4){display: none;}
+    .topnav a.icon {
+      float: right;
+      display: block;
+    }
+  }
+  
+  @media screen and (max-width: 1000px) {
+    .topnav.responsive {position: relative;}
+    .topnav.responsive .icon {
+      position: absolute;
+      right: 0;
+      top: 0;
+    }
+    .topnav.responsive a {
+      float: none;
+      display: block;
+      text-align: left;
+    }
+  }
+
+  /* Style the tab */
+.tab {
+    float: initial;
+    width: 100%;
+    }
+  
+  
+  /* Style the buttons inside the tab */
+  .tab button {
+    width: 30px;
+    border-radius: 6px;
+    box-sizing: border-box;
+    display: inline-block;
+    background-color: black;
+    color: aliceblue;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 10px 12px;
+    transition: 0.3s;
+    font-size: 10px;
+    opacity: 0.75;
+  }
+  
+  /* Change background color of buttons on hover */
+  .tab button:hover {
+    background-color:rgb(5, 152, 201)
+  }
+
+  /* Create an active/current tablink class */
+  .tab button.active {
+    background-color: rgb(255, 217, 2);
+    color:black;
+  }
+  
+/* Style the tab content */
+.tabcontent {
+  display: none;
+  padding: 6px 12px;
+  -webkit-animation: fadeEffect 1s;
+  animation: fadeEffect 1s;
+}
+/* Style the tab */
+.b {
+    overflow: hidden;
+    background-color: #28282b;
+  }
+  
+  
+  /* Style the buttons inside the tab */
+  .b button {
+    background-color: #090909;
+    color:aliceblue;
+    float: center;
+    border: 1px solid #ccc;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 16px;
+    transition: 0.3s;
+    font-size: 18px;
+  }
+  
+  /* Change background color of buttons on hover */
+  .b button:hover {
+    background-color:rgb(5, 152, 201)
+  }
+  
+  /* Create an active/current tablink class */
+  .b button.active {
+    background-color: rgb(255, 217, 2);
+    color:black;
+  }
+  
+  /* Style the tab content */
+  .tabcontent1 {
+    display: none;
+    padding: 6px 12px;
+    -webkit-animation: fadeEffect 1s;
+    animation: fadeEffect 1s;
+  }
+
+  .z {
+    overflow: auto;
+    width: 100%;
+    white-space: nowrap;
+  }
+  
+  /* Style the buttons inside the tab */
+  .z button {
+    display: inline-block;
+    background-color: #28282b;
+    color: white;
+    text-align: center;
+    padding: 10px 12px;
+    text-decoration: none;
+    font-size: 10px;
+    transition: 0.3s;
+  border: #28282b;
+  }
+  
+
+  /* Change background color of buttons on hover */
+  .z button:hover {
+    border-bottom: 3px solid red;
+  }
+  
+  /* Create an active/current tablink class */
+  .z button.active {
+    border-bottom: 3px solid red;
+  }
+  
+  /* Style the tab content */
+  .tabcontent2 {
+    display: none;
+    padding: 6px 12px;
+    -webkit-animation: fadeEffect 1s;
+    animation: fadeEffect 1s;
+  }
+ 
+/* Fade in tabs */
+@-webkit-keyframes fadeEffect {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes fadeEffect {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+
+table {
+    border: 1px solid black;
+  }
+  
+  th, td {
+    text-align: left;
+    padding: 10px;
+  }
+  
+  tr:nth-child(even) {
+    background-color: #1af8f8;
+    color: black;
+  }
+  
+  tr{
+    background-color: yellow;
+    color: black;
+  }
+  .column {
+    float: left;
+    width: 16%;
+    padding: 7px;
+  }
+  .column img{
+    width: 100%;
+    height: 90%;
+    object-fit: cover;
+    border-radius: 5px;
+  }
+  .column:hover{
+    opacity: 0.5;
+  
+  }
+  
+  .desc {
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 10px;
+    text-align: left;
+    font-size: 100%;
+    font-weight: 700;
+    color:rgba(255, 255, 255, 0.882) ;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+   
+  }
+ 
+  a {
+    text-decoration: none;
+  }
+
+  .left{
+    float: left;
+    padding: 0px 12px;
+    width: 75%;
+    height: 300px;
+  }
+.right{
+float: right;
+width: 25%;
+
+}
+
+  @media screen and (max-width: 1200px){
+    .column{width: 33.33%;}
+    .right{
+      float: none;
+      width: 100%;
+    }
+    .left{
+      float: none;
+      width: 100%;
+    }
+    .column:hover{
+      opacity: 1;
+    
+    }
+    
+  }
+  
+  @media screen and (max-width: 800px){
+   .column{width: 33.33%;}
+  
+  }
+
+  .rank{
+    padding: 5px;
+  }
+  .rank .a{
+    background: #00000096;
+    width: 95%;
+    height: 85px; 
+    border-radius: 5px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-right-style: solid ;
+    border-left-style: solid ;
+  border-color: yellow;
+  } 
+  
+  .rank img{
+    float: left;
+    width: 120;
+    height: 85px;
+    padding: 4px;
+  }
+  
+  
+  
+  .rank-text{
+    width: auto;
+    height: 55px;
+    font-family: 'Ubuntu', sans-serif;
+    padding: 10px;
+    text-align: left;
+    font-size: 18px;
+    color:rgba(255, 255, 255, 0.66) ;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+   
+  }
+
+  
+    
+  .row {
+    margin: 10px -16px;
+  }
+  
+  /* Add padding BETWEEN each column */
+  .row,
+  .row > .column {
+    padding: 8px;
+  }
+  
+  /* Create three equal columns that floats next to each other */
+  .column {
+    display: none; /* Hide all elements by default */
+  }
+  
+  /* Clear floats after rows */ 
+  .row:after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+  
+  
+  
+  /* The "show" class is added to the filtered elements */
+  .show {
+    display: block;
+  }
+  
+

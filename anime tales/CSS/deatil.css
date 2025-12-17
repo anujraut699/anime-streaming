@@ -1,0 +1,208 @@
+
+  
+  @import url('https://fonts.googleapis.com/css2?family=Red+Hat+Text&family=Roboto&family=Ubuntu:wght@500&display=swap');
+
+.tab {
+    overflow: auto;
+    width: 100%;
+    background-color: yellow;
+  }
+  
+  /* Style the buttons inside the tab */
+  .tab button {
+    background-color: inherit;
+    float: left;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 16px;
+    transition: 0.3s;
+    width: 33.33%;
+    font-size: 17px;
+  }
+  
+  /* Change background color of buttons on hover */
+  .tab button:hover {
+    background-color: rgb(3, 190, 252);
+  }
+  
+
+  
+  /* Style the tab content */
+  .tabcontent {
+    display: none;
+    padding: 6px 12px;
+    -webkit-animation: fadeEffect 1s;
+    animation: fadeEffect 1s;
+  }
+  
+  .info{
+    overflow: auto;
+    width: 30%;
+    float: left;
+  }
+
+  .info img{
+    width: 300px;
+    float: left;
+    padding: 20px;
+    border-radius: 25px;
+  }
+  .info2 img{
+    margin-left: auto;
+    margin-right: auto;
+    width: 400px;
+    padding: 20px;
+  }
+  .info h1{  
+    font-family: 'Roboto', sans-serif;
+    font-size: 50px;
+    text-align: center;
+  }
+  .info2{
+    width: 70%;
+    float: right;
+  }
+  table{
+    width: 100%;
+  }
+  th{
+    width: 28%;
+    text-align: left;
+    font-size: 30px;
+    color: rgb(247, 6, 6);
+  }
+td{
+  float: left;
+  width: 72%;
+  text-align: left;
+  font-size: 20px;
+  color: white;
+
+}
+.info2 p{
+  color: rgb(4, 180, 239);
+}
+
+  @media only screen and (max-width: 1000px)
+  {.info img{width: 200px;
+  padding: 10px;}
+
+  th{
+    font-size: 20px;
+    width: 25%;
+  }
+td{
+  font-size: 15px;
+  width: 75%;
+}
+  
+  .info2 img{ float:none;
+    padding: none;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  }
+
+  @media only screen and (max-width: 800px)
+  {.info img{ float:none;
+    padding: none;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .info{width: 100%;}
+  .info2{float: none;
+  width: 100%;
+}
+th{
+  width: 30%;
+}
+td{
+width: 70%;
+}
+  }
+
+  .season {
+    overflow: auto;
+    width: 100%;
+    white-space: nowrap;
+  }
+  
+  /* Style the buttons inside the tab */
+  .season button {
+    display: inline-block;
+    background-color: #28282b;
+    color: white;
+    text-align: center;
+    padding: 10px 12px;
+    text-decoration: none;
+    font-size: 10px;
+    transition: 0.3s;
+  border: #28282b;
+  }
+  
+
+  /* Change background color of buttons on hover */
+  .season button:hover {
+    border-bottom: 3px solid red;
+  }
+  
+  /* Create an active/current tablink class */
+  .season button.active {
+    border-bottom: 3px solid red;
+  }
+
+  .tabcontent1 {
+    display: none;
+padding: 6px 12px;
+-webkit-animation: fadeEffect 1s;
+animation: fadeEffect 1s;
+  }
+
+  .EP {
+    overflow: auto;
+    float: initial;
+  }
+  
+  
+  .EP button {
+    background-color: black;
+    color: aliceblue;
+    float: left;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 16px;
+    transition: 0.3s;
+    font-size: 17px;
+  }
+  
+  .EP button:hover {
+    background-color:rgb(5, 152, 201)
+  }
+
+  .EP button.active {
+    background-color: rgb(255, 217, 2);
+    color:black;
+  }
+  
+
+.EPcontent {
+  display: none;
+  padding: 6px 12px;
+  -webkit-animation: fadeEffect 1s;
+  animation: fadeEffect 1s;
+}
+
+  /* Fade in tabs */
+@-webkit-keyframes fadeEffect {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes fadeEffect {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
